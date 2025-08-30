@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My IT Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h2 class="logo">My Portfolio</h2>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Hi, I'm Melvin Antony</h1>
+    <p>IT Professional | Web Developer | Tech Enthusiast</p>
+    <button onclick="scrollToContact()">Hire Me</button>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I am an IT professional passionate about technology, web development, and innovative solutions. I enjoy solving problems and building efficient applications.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skill">
+      <span>HTML/CSS</span>
+      <div class="bar"><div class="progress" style="width:90%"></div></div>
+    </div>
+    <div class="skill">
+      <span>JavaScript</span>
+      <div class="bar"><div class="progress" style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Python</span>
+      <div class="bar"><div class="progress" style="width:75%"></div></div>
+    </div>
+    <div class="skill">
+      <span>Networking</span>
+      <div class="bar"><div class="progress" style="width:70%"></div></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive portfolio website built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <h3>Task Manager</h3>
+        <p>A simple task manager web app using JavaScript for task CRUD operations.</p>
+      </div>
+      <div class="project-card">
+        <h3>Networking Lab</h3>
+        <p>Designed and simulated networking projects with Cisco Packet Tracer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Melvin Antony | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
